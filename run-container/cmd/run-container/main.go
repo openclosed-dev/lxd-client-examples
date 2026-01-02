@@ -6,10 +6,25 @@ import (
 	"os"
 
 	"run-container/internal/lxc"
+
+	"github.com/openclosed-dev/slogan/appinsights"
 )
 
 func main() {
-	err := runContainer("ubuntu-cui", "test")
+
+	connectionString := os.Getenv("APPLICATIONINSIGHTS_CONNECTION_STRING")
+
+	handler, err := appinsights.NewHandler(connectionString, nil)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error: %v\n", err)
+		os.Exit(1)
+	}
+	defer handler.Close()
+
+	logger := slog.New(handler)
+	slog.SetDefault(logger)
+
+	err = runContainer("ubuntu-cui", "test")
 	if err != nil {
 		slog.Error("Failed", "error", err)
 		fmt.Fprintf(os.Stderr, "Error: %v\n", err)
