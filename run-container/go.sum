@@ -59,6 +59,8 @@ github.com/openclosed-dev/slogan v0.0.0-20260102032941-d76e55852297 h1:9XmOawH+d
 github.com/openclosed-dev/slogan v0.0.0-20260102032941-d76e55852297/go.mod h1:1c/tiM++o7TnyP1WNnbnMecG2Yjs7kGmkXmVj8WzElg=
 github.com/openclosed-dev/slogan v0.1.0 h1:qaCHO50wSmh4IZa9A4ljCboRjV9fzchpk+d394eRpMU=
 github.com/openclosed-dev/slogan v0.1.0/go.mod h1:1c/tiM++o7TnyP1WNnbnMecG2Yjs7kGmkXmVj8WzElg=
+github.com/openclosed-dev/slogan v0.2.0 h1:Nh1z0IJ366ADFqu5pZY7SdMcYeONaeCx2J5Od9xHSfs=
+github.com/openclosed-dev/slogan v0.2.0/go.mod h1:1c/tiM++o7TnyP1WNnbnMecG2Yjs7kGmkXmVj8WzElg=
 github.com/pkg/sftp v1.13.10 h1:+5FbKNTe5Z9aspU88DPIKJ9z2KZoaGCu6Sr6kKR/5mU=
 github.com/pkg/sftp v1.13.10/go.mod h1:bJ1a7uDhrX/4OII+agvy28lzRvQrmIQuaHrcI1HbeGA=
 github.com/pkg/xattr v0.4.12 h1:rRTkSyFNTRElv6pkA3zpjHpQ90p/OdHQC1GmGh1aTjM=

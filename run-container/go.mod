@@ -4,7 +4,7 @@ go 1.25.5
 
 require (
 	github.com/canonical/lxd v0.0.0-20251205145946-2d41139159b3
-	github.com/openclosed-dev/slogan v0.1.0
+	github.com/openclosed-dev/slogan v0.2.0
 )
 
 require (
